@@ -2,6 +2,7 @@
 ## 线性回归模型搭建
 ![](https://img.shields.io/badge/使用的模块-tensorFlow-green.svg) 
 ![](https://img.shields.io/badge/-pandas-green.svg) 
+![](https://img.shields.io/badge/-numpy-green.svg) 
 ![](https://img.shields.io/badge/-matplotlib-green.svg)  
 ![](https://img.shields.io/badge/用到的资源-csv格式列表文件-blue.svg) 
 ### 实例
@@ -26,6 +27,7 @@ for i in range(50):
 import tensorflow as tf
 import pandas as pd
 import matplotlib.pyplot as plt
+import numpy as np
 ```
   
 ```python
@@ -77,7 +79,7 @@ _________________________________________________________________
   
 * 配置算法
 ```python
-model.compile( optimizer='adam',  # 优化方法：梯度下降 
+model.compile( optimizer='adam',  # 优化方法：梯度下降，默认学习速率为0.001
 	loss='mse'  # 损失函数：均方差
 	)
 ```
@@ -111,4 +113,18 @@ Epoch 4999/5000
 Epoch 5000/5000
 50/50 [==============================] - 0s 80us/sample - loss: 10.0373
 <tensorflow.python.keras.callbacks.History object at 0x000001ADA773AB08>
+```
+* 测试训练后的模型
+```python
+print(model.predict(np.array([50])))
+```
+> 填入参数的数据类型为numpy。  
+如果要把先前的数据集作为测试集，则需要进行格式转换，因为先前数据是`pandas`的`Series`类。否则会报错：  
+```
+WARNING:tensorflow:Falling back from v2 loop because of error: Failed to find data adapter that can handle input: <class 'pandas.core.series.Series'>, <class 'NoneType'>
+```
+转换方法如下：  
+```python
+x_test = x.to_numpy()
+print(model.predict(x_test))
 ```
