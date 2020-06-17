@@ -22,9 +22,13 @@ import matplotlib.pyplot as plt
 ```python
 print('TensorFlow Version:{}'.format(tf.__version__))  # 以格式化方式打印TensorFlow版本号
 data = pd.read_csv('data\\test.csv')  # 读取数据集
+plt.scatter(data.x,data.y)  # 绘制点状图
+plt.show() 
 x = data.x  # type: <class 'pandas.core.series.Series'>
 y = data.y
 ```
+**点状图**  
+![](https://hbimg.huabanimg.com/637f7de9d331633b69cc5a450df47df264f61a9f338e-aXGqLu)  
 * 这里使用顺序模型: Sequential  
 ```python
 model = tf.keras.Sequential()  # 初始化一个模型
