@@ -4,9 +4,18 @@
 ![](https://img.shields.io/badge/-pandas-green.svg) 
 ![](https://img.shields.io/badge/-matplotlib-green.svg)  
 ![](https://img.shields.io/badge/用到的资源-csv格式列表文件-blue.svg) 
-### 线性回归
-这里使用的例子：**受教育年数**和**工作收入**之间的关系。  
-假设**受教育年数**与**收入**之间为线性关系。则可以得出简单的一次线性方程：`f(x)=ax+b`  
+### 实例
+> 这里我随便写了一段代码,生成一个数据集，包含一个自变量`x`和因变量`y`。  
+代码如下：
+  
+```python
+import random
+print('序号,x,y')
+for i in range(50):
+	row = str(i+1)+','+str(random.randint(0,99))+','+str(random.randint(0,99))
+	print(row)
+```
+  
 **目标**：求出`a`和`b`  
 **解决方案**：用已有的的数据集中大量`f(x)`和`x`来猜测`a`和`b`的值，并用**损失函数**来判断猜测的结果与真实数据之间的差距，设法使**差距**不断缩小。  
 * **损失函数** --> 这里使用`均方差`  
