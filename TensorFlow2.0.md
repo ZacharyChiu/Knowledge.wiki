@@ -1,4 +1,4 @@
-# 用TensorFlow2.0构建模型
+# 用TensorFlow2.0构建神经网络模型
 ## 线性回归模型搭建
 ![](https://img.shields.io/badge/使用的模块-tensorFlow-green.svg) 
 ![](https://img.shields.io/badge/-pandas-green.svg) 
@@ -127,3 +127,6 @@ WARNING:tensorflow:Falling back from v2 loop because of error: Failed to find da
 x_test = x.to_numpy()
 print(model.predict(x_test))
 ```
+***
+# 资料
+[TensorFlow2教程|知乎](https://zhuanlan.zhihu.com/p/59507137)
