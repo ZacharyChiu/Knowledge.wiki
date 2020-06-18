@@ -1,3 +1,7 @@
+# 资料
+[简单粗暴TF2.0教程|TensorFlow官方教程](https://tf.wiki/zh_hans/preface.html)
+[TensorFlow2教程|知乎](https://zhuanlan.zhihu.com/p/59507137)
+***
 # 用TensorFlow2.0构建神经网络模型
 ## 线性回归模型搭建
 ![](https://img.shields.io/badge/使用的模块-tensorFlow-green.svg) 
@@ -128,5 +132,3 @@ x_test = x.to_numpy()
 print(model.predict(x_test))
 ```
 ***
-# 资料
-[TensorFlow2教程|知乎](https://zhuanlan.zhihu.com/p/59507137)
