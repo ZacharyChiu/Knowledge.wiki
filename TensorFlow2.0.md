@@ -47,7 +47,7 @@ model = tf.keras.Sequential()  # 初始化一个模型
 * 配置模型
 ```python
 model.add(
-	tf.keras.layers.Dense(1,input_shape=(1,))  # 参数说明：Dense(输出数据的维度, input_shape(输入数据维度元组形式))
+	tf.keras.layers.Dense(1,input_shape=(1,))  
 	)
 ```
 > * 使用`add`给模型添加层
@@ -87,7 +87,6 @@ model.compile( optimizer='adam',  # 优化方法：梯度下降，默认学习�
 * 用fit方法训练,并记录下来（history）
 ```python
 history = model.fit(x,y,epochs=5000)  #对所有数据的训练次数：5000次
-print(history)
 ```
 **运行结果**
 ```
