@@ -1,5 +1,5 @@
 # 资料
-[简单粗暴TF2.0教程|TensorFlow官方教程](https://tf.wiki/zh_hans/preface.html)
+[简单粗暴TF2.0教程|TensorFlow官方教程](https://tf.wiki/zh_hans/preface.html)  
 [TensorFlow2教程|知乎](https://zhuanlan.zhihu.com/p/59507137)
 ***
 # 用TensorFlow2.0构建神经网络模型
